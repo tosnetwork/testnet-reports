@@ -30,6 +30,10 @@
       "operator_label": "incentivedorg",
       "github": "incentivedorg"
     },
+    "ext-08": {
+      "operator_label": "nlz",
+      "github": "nataladazlata"
+    },
     "ext-09": {
       "operator_label": "heronodevietnamese",
       "github": "heronodevietnamese"
@@ -57,6 +61,10 @@
     "ext-18": {
       "operator_label": "beehiveteam",
       "github": "BeeHiveTeam"
+    },
+    "ext-20": {
+      "operator_label": "valiy87-validator",
+      "github": "13Tatana"
     },
     "ext-21": {
       "operator_label": "nodesafe",

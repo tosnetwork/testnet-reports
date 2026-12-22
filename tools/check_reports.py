@@ -88,7 +88,7 @@ def find_secrets(text: str) -> list[str]:
     return found
 
 
-def check_report(path: Path, seats: dict[str, str]) -> list[str]:
+def check_report(path: Path, seats: dict[str, str], imported: frozenset[str] = IMPORTED) -> list[str]:
     errors = []
     match = NAME.match(path.name)
     if not match:
@@ -109,7 +109,7 @@ def check_report(path: Path, seats: dict[str, str]) -> list[str]:
         return errors + ["empty"]
     if seats[seat].lower() not in text.lower():
         errors.append(f"does not contain the pool address of {seat}")
-    if path.name not in IMPORTED:
+    if path.name not in imported:
         lines = [line.strip() for line in text.splitlines()]
         for field in FIELDS:
             values = [line.split(":", 1)[1].strip() for line in lines
@@ -240,7 +240,7 @@ def main() -> int:
             failures += 1
             continue
         if NAME.match(path.name):
-            errors = check_report(path, round_pools)
+            errors = check_report(path, round_pools, imported=frozenset())
         else:
             errors = check_bundle(path, bundle_seats)
         for error in errors:

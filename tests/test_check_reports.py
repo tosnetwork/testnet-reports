@@ -198,6 +198,13 @@ class RoundReportChecks(unittest.TestCase):
         self.assertEqual(status, 1)
         self.assertIn("ext-07 is not a seat", out)
 
+    def test_the_imported_exemption_does_not_reach_this_round(self):
+        pool = "-1:" + "ab" * 32
+        seats = {"ext-05": {"github": "someone", "pool": pool}}
+        status, out = self.run_main({"epoch10/ext-05/ext-05-R1-report.md": "Public pool address: " + pool + "\n"}, seats)
+        self.assertEqual(status, 1)
+        self.assertIn('missing the line "Clock"', out)
+
     def test_other_names_in_the_round_directory_are_still_bundles(self):
         seats = {"ext-07": {"github": "someone", "pool": "-1:" + "ab" * 32}}
         status, out = self.run_main({"epoch10/ext-07/notes.md": "x"}, seats)

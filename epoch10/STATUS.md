@@ -15,7 +15,7 @@ its election ran on 2026-12-21), 2 = 2026-12-23, and so on.
 | ext-07 | |
 | ext-08 | consistent (pool in the term 1 validator set with the equal-weight stake; key block and reported heads match the chain) |
 | ext-09 | |
-| ext-10 | |
+| ext-10 | consistent (pool in the term 1 validator set; key block and reported heads match the chain) |
 | ext-11 | |
 | ext-12 | |
 | ext-13 | |

@@ -10,7 +10,7 @@ its election ran on 2026-12-21), 2 = 2026-12-23, and so on.
 | ext-02 | consistent (pre-election host values not captured; handover confirmed by the coordinator in the pull request) |
 | ext-03 | |
 | ext-04 | consistent (pool balance and equal-weight stake match the chain; handover confirmed by the coordinator) |
-| ext-05 | |
+| ext-05 | consistent (pool in the term 1 validator set; reported heads match the chain; key block taken from the ext-01 report and confirmed by the coordinator) |
 | ext-06 | consistent (pool in the term 1 validator set; key block and reported heads match the chain; the reported host overload of Dec 22, about 17:50 to 18:25 UTC, shows as a gap in its signatures) |
 | ext-07 | |
 | ext-08 | consistent (pool in the term 1 validator set with the equal-weight stake; key block and reported heads match the chain) |

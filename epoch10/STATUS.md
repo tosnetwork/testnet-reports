@@ -19,6 +19,6 @@ its election ran on 2026-12-21), 2 = 2026-12-23, and so on.
 | ext-11 | |
 | ext-12 | |
 | ext-13 | |
-| ext-16 | |
+| ext-16 | consistent (pool in the term 1 validator set; the eight reported heads match the chain; key block not captured by the operator, confirmed by the coordinator in the pull request) |
 | ext-18 | |
 | ext-20 | |
